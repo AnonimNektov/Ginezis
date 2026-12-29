@@ -1,2 +1,2 @@
 # Ginezis
-The Ginezis Association website.
+The Ginezis Association.
