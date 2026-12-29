@@ -1,13 +1,10 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Mors, apacalypsis</title>
 </head>
 <body>
     <h1>Welcome to сайт ассоциации Ginezis!</h1>
     <p>Мы никто и нече не делаем (наверное пока что).</p>
-    <img src="images/photo.jpg" alt="Здесь должно быть фото" width="250">
     <h2>И да, это Альфа-Альфа версия сайта.</h2>
 </body>
 </html>
